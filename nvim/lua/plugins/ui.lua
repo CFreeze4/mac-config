@@ -169,31 +169,7 @@ return {
 						{ key = "L", desc = "Lazy", action = ":Lazy", enabled = package.loaded.lazy ~= nil },
 						{ key = "q", desc = "Quit", action = ":qa" },
 					},
-					header = [[
-
-Okay... Let's see
-I guess that I'm confused again
-Am I here, or am I there?
-I don't know..
-Over there, I'm everywhere,
-I know that...
-But here is connected to over there,
-is that right?
-But then, where is the real me
-after all is said and done?
-Oh, there is no real me,
-I guess that's it.
-I only exist inside those people
-aware of my existence.
-But what about this me that
-I can hear talking about
-right here and now?
-It's me, isn't it?
-This me that I hear talking...
-Who is it?
-Who's me?
-
-]],
+					header = [[ ]],
 				},
 				formats = {
 					header = { "%s", align = "left" },

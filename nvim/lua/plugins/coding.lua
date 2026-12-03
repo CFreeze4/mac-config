@@ -54,4 +54,17 @@ return {
 			require("claude-code").setup()
 		end,
 	},
+
+	-- Lua
+	{
+		"folke/zen-mode.nvim",
+		opts = {
+			on_open = function()
+				require("incline").disable()
+			end,
+			on_close = function()
+				require("incline").enable()
+			end,
+		},
+	},
 }
